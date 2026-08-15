@@ -1,0 +1,7 @@
+{
+  "name": "classification-metrics-workbench-functional",
+  "title": "Classification Metrics Workbench Functional",
+  "description": "Builds a confusion matrix and class metrics from sample labels.",
+  "kind": "python",
+  "index": 88
+}
